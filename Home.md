@@ -8,6 +8,7 @@ General Information:
 - Galaxy
 - Nextflow
 - Nextflow Tower
+- Other tools
 
 WEHI Specific Information (for students):
 - Getting Started
@@ -80,6 +81,10 @@ Users can launch pre-configured pipelines with ease, while the flexible API prov
 - [Installation Guide](https://help.tower.nf/23.1/enterprise/)
 - [Documentation](https://help.tower.nf/23.1/)
 - [Official Website](https://cloud.tower.nf/)
+
+## Other Tools
+Here is a comparison table organised by previous students:
+![tools](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/blob/main/Platform%20comparison.png)
 
 ---
 # WEHI Specific Information

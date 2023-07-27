@@ -102,9 +102,6 @@ This project work with data produced by [3D Lightsheet Microscopy](https://www.y
 Milton is the HPC used at WEHI. Follow [Milton Setup](https://wehieduau.sharepoint.com/sites/rc2/SitePages/using-milton.aspx?web=1&xsdata=MDV8MDF8fGJhMTA1Y2QwNGRiNDQ0ZTI0Mjk0MDhkYWQxYTU1OWQ4fGFhN2M3MmUyYzVjZjRhNDBhMjJhYTU4NWMwNGNhMDdjfDB8MHw2MzgwNTI4MDUzMzM1MDA1NjR8VW5rbm93bnxWR1ZoYlhOVFpXTjFjbWwwZVZObGNuWnBZMlY4ZXlKV0lqb2lNQzR3TGpBd01EQWlMQ0pRSWpvaVYybHVNeklpTENKQlRpSTZJazkwYUdWeUlpd2lWMVFpT2pFeGZRPT18MXxNVFkyT1RZNE16Y3pNalk1TXpzeE5qWTVOamd6TnpNeU5qa3pPekU1T20xbFpYUnBibWRmVGxScmVGcEhWbWhaTWtWMFRWUkdhazE1TURCTlIxbDRURlJuZWxwRVFYUk9WRVpzVFZSck1VNTZRbXhhVjFadFFIUm9jbVZoWkM1Mk1nPT18MDRhYTYxYmU5YmJiNDAxNDQyOTQwOGRhZDFhNTU5ZDh8NTExMjg2MjFiZmM0NDFiMGE2ZGUzOGQ2YWYzMDNlMmE%3D&sdata=blovM3BzRmQwV1J3YzBhRGExd2NmenpXR2VDMmxDQWVOclV3eUIzcnh5az0%3D&ovuser=0e5bf3cf-1ff4-46b7-9176-52c538c22a4d%2Csudiz%40student.unimelb.edu.au&OR=Teams-HL&CT=1670280871424&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiIyNy8yMjEwMjgwNzIwMCIsIkhhc0ZlZGVyYXRlZFVzZXIiOnRydWV9) to get started.
 
 ## Other Directories (for 2023 sem2 intake)
-
-- [Shared Drive](https://drive.google.com/drive/folders/186MxmarfeZqoJfcsiaIYojX-FTjOZioU?usp=drive_link)
-- [Meeting notes](https://docs.google.com/document/d/1UEPsfUaInItshv7jPXXyo1aayWIt4zQKBGHZNqaDdr4/edit?usp=sharing)
 - [Confluence](https://fionazhang.atlassian.net/wiki/spaces/ImagingWEH/overview)
 
 

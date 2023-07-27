@@ -105,6 +105,7 @@ Milton is the HPC used at WEHI. Follow [Milton Setup](https://wehieduau.sharepoi
 
 - [Shared Drive](https://drive.google.com/drive/folders/186MxmarfeZqoJfcsiaIYojX-FTjOZioU?usp=drive_link)
 - [Meeting notes](https://docs.google.com/document/d/1UEPsfUaInItshv7jPXXyo1aayWIt4zQKBGHZNqaDdr4/edit?usp=sharing)
+- [Confluence](https://fionazhang.atlassian.net/wiki/spaces/ImagingWEH/overview)
 
 
 ---

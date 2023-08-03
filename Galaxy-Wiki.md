@@ -2,6 +2,8 @@
 
 Galaxy is a web-accessible open-source framework specifically designed to facilitate data analysis within the realms of bioinformatics and computational biology. It aims to offer researchers lacking in-depth programming knowledge the ability to engage with complex computational procedures and workflows.
 
+![galaxy_desktop](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/blob/main/galaxy_desktop.png)
+
 ## General Information
 
 | Attribute                  | Information                                  |

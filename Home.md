@@ -19,7 +19,7 @@ WEHI Specific Information (for students):
 # General Information
 
 ## Introduction
-The core of the project is to make the HPC democratisable for [Imaging](https://imaging.wehi.edu.au/) researchers at WEHI. The project aims to propose a user friendly and easily accessible workflow for analysing 3D Lightsheet Image data using Milton HPC. It also include a detailed analysis for the platforms Galaxy and Nextflow.
+The core of the project is to make the HPC democratisable for [Imaging](https://imaging.wehi.edu.au/) researchers at WEHI. The project aims to propose a user friendly and easily accessible workflow for analysing 3D Lightsheet Image data using Milton HPC. It also include a detailed analysis for the platforms Galaxy and Nextflow. Go to [this page](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/High%E2%80%90level-Architecture) for a high-level architecture overview of the project.
 
 ## [Galaxy](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Galaxy-Wiki)
 Galaxy is an open-source, web-based platform that provides a user-friendly environment for performing data analysis, particularly in the fields of bioinformatics and computational biology. It was developed to make complex computational tools and workflows more accessible to researchers who may not have extensive programming experience.

@@ -4,7 +4,6 @@
 - Nextflow
 - Nextflow Tower
 - Other tools
-
 ---
 
 ## Introduction

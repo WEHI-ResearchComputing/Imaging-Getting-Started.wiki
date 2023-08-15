@@ -6,20 +6,20 @@ The napari plugin allows deskewing, cropping, visualisation and designing custom
 
 ## Interactive Workflow Example
 
-| Step | Action |
-|--------|----------------------|
-| **Setup & Installation** | Install `napari-assistant` and `napari-pyclesperanto-assistant` via `napari -> Plugins -> Install/Uninstall Plugins`. |
-| **1. Preparation** | Use `Crop Preview` under `Crop and Deskew` tab in `napari-lattice` to crop LLS data. **Recommendation:** Start with small cropped volumes for faster processing. |
-| **2. Begin Processing** | Select image layer and navigate to `Plugins -> clesperanto-Assistant`. |
-| **3. Noise Removal** | Click `Remove Noise`. Set Kernel Radii for x,y,z to 1,1,1. Observe that the `Result of gaussian_blur` layer updates in real-time. |
-| **4. Image Binarization** | In the `clesperanto: Assistant` window, click `Binarize` and select `threshold_otsu` for binary image creation. |
-| **5. Cell Labeling** | Click `Label` and opt for `Connected component labeling (clesperanto)` to give each cell a unique ID. |
-| **6. Workflow Inspection** | View the designed workflow using `Plugins -> napari-workflow-inspector: Workflow Widget`. |
-| **7. Optimization** | Delete threshold and labeling layers and apply `Voronoi-Otsu Labelling`. The workflow inspector will update with each modification. |
-| **8. Exporting Workflow** | Under `clesperanto-assistant`, use `Save and load workflows` and then `Export to workflow file` to save as a .yml file. |
-| **9. Applying to LLS Data** | Clear/reinitialize in `napari-lattice`. Use the `Workflow` tab to load and apply the saved workflow. Upon completion, a new image layer will be added. |
-| **10. ROI (Optional)** | Choose `Crop Data` and highlight your ROI. The ROI bounding box is derived from the shapes layer under `roi` layer list. |
-| **11. Saving Workflow Output** | Implement the workflow on your chosen data range and save as .h5 or .tiff. For a timeseries dataset, apply to specific timepoints and channels. Progress can be viewed in the terminal. |
+| Step | Action               | Description                                                                                                                                                            |
+|------|----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 0    | Setup & Installation | Install `napari-assistant` and `napari-pyclesperanto-assistant` via `napari -> Plugins -> Install/Uninstall Plugins`.                                                  |
+| 1    | Preparation          | Use `Crop Preview` under `Crop and Deskew` tab in `napari-lattice` to crop LLS data. **Recommendation:** Start with small cropped volumes for faster processing.       |
+| 2    | Begin Processing     | Select image layer and navigate to `Plugins -> clesperanto-Assistant`.                                                                                                |
+| 3    | Noise Removal        | Click `Remove Noise`. Set Kernel Radii for x,y,z to 1,1,1. Observe that the `Result of gaussian_blur` layer updates in real-time.                                      |
+| 4    | Image Binarization   | In the `clesperanto: Assistant` window, click `Binarize` and select `threshold_otsu` for binary image creation.                                                       |
+| 5    | Cell Labeling        | Click `Label` and opt for `Connected component labeling (clesperanto)` to give each cell a unique ID.                                                                  |
+| 6    | Workflow Inspection  | View the designed workflow using `Plugins -> napari-workflow-inspector: Workflow Widget`.                                                                              |
+| 7    | Optimization         | Delete threshold and labeling layers and apply `Voronoi-Otsu Labelling`. The workflow inspector will update with each modification.                                    |
+| 8    | Exporting Workflow   | Under `clesperanto-assistant`, use `Save and load workflows` and then `Export to workflow file` to save as a .yml file.                                                |
+| 9    | Applying to LLS Data | Clear/reinitialize in `napari-lattice`. Use the `Workflow` tab to load and apply the saved workflow. Upon completion, a new image layer will be added.                  |
+| 10   | ROI (Optional)       | Choose `Crop Data` and highlight your ROI. The ROI bounding box is derived from the shapes layer under `roi` layer list.                                               |
+| 11   | Saving Workflow Output | Implement the workflow on your chosen data range and save as .h5 or .tiff. For a timeseries dataset, apply to specific timepoints and channels. Progress can be viewed in the terminal. |
 
 ## Custom Workflow Example
 

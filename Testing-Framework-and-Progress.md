@@ -13,8 +13,8 @@ For each relevant DMS (skip to step 5 where applicable);
  
 | Step | 1. Napari Plugin     | 2a. Nextflow     | 2b. Nextflow Tower  | 3. Galaxy                                                                                                                                                  |
 |------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|
-|1|:heavy_check_mark:| | | |
-|2| :heavy_check_mark:| | | |
+|1|:heavy_check_mark:|:heavy_check_mark:| | |
+|2| :heavy_check_mark:|:heavy_check_mark:| | |
 |3| :heavy_check_mark:| | | |
 |4| | | | |
 |5| | | | |

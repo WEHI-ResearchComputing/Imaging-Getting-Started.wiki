@@ -1,8 +1,10 @@
 ## Table of Contents
 - Introduction
 - Galaxy
+- Napari Lattice
 - Nextflow
 - Nextflow Tower
+- Napari Lattice
 - Other tools
 ---
 
@@ -33,6 +35,9 @@ Cons:
 - Limited Flexibility: Galaxy's GUI-driven approach may be limiting for users who require more advanced customization and optimization in their workflows.
 - Dependent on Galaxy's Ecosystem: Users are tied to Galaxy's toolset and may encounter limitations when using tools not available in Galaxy's environment.
 - Server Resource Limitations: Public Galaxy servers may have restrictions on data storage and execution time.
+
+## [Napari Lattice](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Napari-Lattice-Wiki)
+Napari-lattice is a Python plugin that offers functionality for deskewing, cropping, visualization, and the creation of custom analysis pipelines specifically tailored for lattice lightsheet data, particularly from the Zeiss Lattice Lightsheet system. This plugin has been optimized to operate efficiently in headless mode.
 
 ## Nextflow
 

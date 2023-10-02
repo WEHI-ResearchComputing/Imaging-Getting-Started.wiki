@@ -1,3 +1,3 @@
 This page contains documentation for the custom platform:
 1. [User Story]()
-2. [High-Level Architecture]()
+2. [High-Level Architecture](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/High%E2%80%90level-Architecture)

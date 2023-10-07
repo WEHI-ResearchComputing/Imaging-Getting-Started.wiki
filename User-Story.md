@@ -2,7 +2,7 @@
 
 ## Overview
 
-As a research scientist at WEHI, I want to utilize the WEHI RCP Customised Platform to perform image analyses efficiently. The platform should provide a user-friendly interface with workflows for common image analyses and allow me to customize and execute Python scripts for more specialized tasks.
+As a research scientist at WEHI, I want to utilize the WEHI RCP Customised Platform to perform image analyses efficiently. The platform should provide a user-friendly interface with workflows for common image analyses and allow me to customize and execute Python scripts for more specialized tasks. The platform should also work with Milton to submit SLURM job scripts without using command line.”
 
 ## Acceptance Criteria
 

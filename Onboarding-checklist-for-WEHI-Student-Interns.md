@@ -6,8 +6,8 @@
 
 For students in this project, follow these steps to get started:
 
-1. Finish university mandatory modules for the internship placement
-2. Set up WEHI workday & finish mandatory modules and courses
+1. Finish university mandatory modules for the internship placement, and Set up WEHI workday & finish mandatory modules and courses
+2. The presentation of previous students can be accessed via Teams/Sharepoint (this needs a link).
 3. Read and complete [Onboarding Document](https://figshare.com/articles/online_resource/RDM_0138_RCP_Student_Onboarding_Checklist/23280815)
 3. NOTE: ADD ACTION: Rowland to email Lachlan for access to workflow 2
 4. Run [workflow 1 - HDAB counts](https://github.com/BioimageAnalysisCoreWEHI/HDAB_counts_HPC) on Milton [with this data](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Image%20Introduction/2023%20Semester%202%20Technical%20notes/Data%20for%20Imaging%20Workflows.docx?d=w1b3009814c4242c980b9265d31320482&csf=1&web=1&e=JdAcXO). This helps you get a benchmark on what is needed for other systems. 

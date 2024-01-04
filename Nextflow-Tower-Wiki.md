@@ -21,7 +21,7 @@ When choosing to use Nextflow Tower, please be aware that Nextflow Tower capture
 * Custom logging commands (view operators)
 * Pipeline code including process names and configuration
 * Pipeline parameter values
-* Any reports you have configured with Tower: (https://help.tower.nf/latest/reports/overview/)[https://help.tower.nf/latest/reports/overview/]
+* Any reports you have configured with Tower: https://help.tower.nf/latest/reports/overview/
  
 
 Only use Nextflow Tower if it is safe for:

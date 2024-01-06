@@ -12,6 +12,10 @@
 The core of the project is to make the HPC democratisable for [Imaging](https://imaging.wehi.edu.au/) researchers at WEHI. The project aims to propose a user friendly and easily accessible workflow for analysing 3D Lightsheet Image data using Milton HPC. It also include a detailed analysis for the platforms Galaxy and Nextflow. Go to [this page](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/High%E2%80%90level-Architecture) for a high-level architecture overview of the project.
 
 ### Short-term and long-term Workflow
+The nature of the accessble workflow should be determined by the specific needs of the researchers. Workflow can be categorised into short-term and long-term.
+#### Short-Term Workflow: This is characterised by its reactive nature. Here, the workflow is tailored to specific, immediate research needs, often requiring customisation and quick adaptations. The workflow is driven by the unique requirements of each research project, leading to varied and often non-repetitive tasks.
+
+#### Long-Term Workflow: In contrast, this is proactive and more consistent. The workflow is typically established based on data coming from instruments, with only minor modifications needed over time. This leads to a more fixed, standardized process.
 
 
 ## [Galaxy](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Galaxy-Wiki)

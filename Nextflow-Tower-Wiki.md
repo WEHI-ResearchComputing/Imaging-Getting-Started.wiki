@@ -36,4 +36,5 @@ Only use Nextflow Tower if it is safe for:
 * BioCommons administrators to have access to these logs (BioCommons runs the Nextflow Tower server)
 * Copies of the logs to be stored outside of WEHI, since Tower stores a copy of these logs
 
-
+## To run the Tower on SLURM-shell
+This [link](https://wehieduau.sharepoint.com/sites/rc2/SitePages/Nextflow-Tower.aspx#first-time-setup) will give you instructions on how to set up, run, and add new pipelines on the Tower via SLURM-shell.

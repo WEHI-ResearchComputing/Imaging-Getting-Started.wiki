@@ -11,7 +11,7 @@
 ## Introduction
 The core of the project is to make the HPC democratisable for [Imaging](https://imaging.wehi.edu.au/) researchers at WEHI. The project aims to propose a user friendly and easily accessible workflow for analysing 3D Lightsheet Image data using Milton HPC. It also include a detailed analysis for the platforms Galaxy and Nextflow. Go to [this page](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/High%E2%80%90level-Architecture) for a high-level architecture overview of the project.
 
-Short-term and long-term Workflow
+### Short-term and long-term Workflow
 
 
 ## [Galaxy](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Galaxy-Wiki)

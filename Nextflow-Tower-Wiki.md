@@ -38,3 +38,4 @@ Only use Nextflow Tower if it is safe for:
 
 ## To run the Tower on SLURM-shell
 This [link](https://wehieduau.sharepoint.com/sites/rc2/SitePages/Nextflow-Tower.aspx#first-time-setup) will give you instructions on how to set up, run, and add new pipelines on the Tower via SLURM-shell.
+Here is a demo (To be edited).

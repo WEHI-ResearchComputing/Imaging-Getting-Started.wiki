@@ -7,7 +7,7 @@ As a research scientist, I am seeking a **custom, yet simple and highly specific
 3. **Dependency on Bioimaging Specialists**: In the absence of a bioimaging specialist, I struggle with technical issues, making it hard for me to work independently.
 
 --- 
-[^1]: Simple and highly specific workflow: 
+[^1]: Simple and highly specific workflow
 
 ---
 

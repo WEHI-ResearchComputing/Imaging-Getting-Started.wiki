@@ -1,13 +1,14 @@
 ### **Research Scientist's Request for Custom Workflow**
 
-As a research scientist, I am seeking a **custom, yet simple and highly specific workflow**.[^1] This workflow is intended to address the unique challenges I face with my data, which has elements of ambiguity. My requirements and challenges are as follows:
+As a research scientist, I am seeking a **custom, yet simple and highly specific workflow**[^1]. This workflow is intended to address the unique challenges I face with my data, which has elements of ambiguity. My requirements and challenges are as follows:
 
 1. **Custom Workflow for Ambiguous Data**: I need a workflow tailored to handle the specific ambiguities in my data.
 2. **Challenges with Command Line Interface**: Using command line tools, particularly on the Milton platform, is proving difficult and challenging for me.
 3. **Dependency on Bioimaging Specialists**: In the absence of a bioimaging specialist, I struggle with technical issues, making it hard for me to work independently.
 
 --- 
-[^1]: Simple and highly specific workflow
+
+[^1]: Simple and highly specific workflow: 
 
 ---
 

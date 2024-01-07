@@ -6,6 +6,7 @@ As a research scientist, I am seeking a **custom, yet simple and highly specific
 2. **Challenges with Command Line Interface**: Using command line tools, particularly on the Milton platform, is proving difficult and challenging for me.
 3. **Dependency on Bioimaging Specialists**: In the absence of a bioimaging specialist, I struggle with technical issues, making it hard for me to work independently.
 
+--- 
 [^1]: Simple and highly specific workflow: 
 
 ---

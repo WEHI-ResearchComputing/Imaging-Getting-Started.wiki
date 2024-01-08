@@ -27,7 +27,7 @@ The envisioned solution bridges the expertise of both the imaging and research t
 - **Display Real-time Output**: Users will be able to view the progress and results of their submitted jobs directly within the interface.
 - **Accommodate Varied Workflows**: The system will support both short-term and long-term workflows, adapting to the temporal demands of different projects.
 
-For a deeper understanding of the context and technical environment, consider reviewing the [Overview of Domain](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Overview-of-Domain).
+For a deeper understanding of the context and technical environment, consider reviewing the [Nextflow Tower Wiki](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Nextflow-Tower-Wiki).
 
 This approach keeps user accessibility at the forefront while maintaining the robustness and flexibility needed for complex bioimaging tasks.
 

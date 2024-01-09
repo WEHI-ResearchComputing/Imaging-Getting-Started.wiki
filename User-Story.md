@@ -13,6 +13,7 @@ This is characterised by its reactive nature. Here, the workflow is tailored to 
 
 #### Long-Term Workflow
 In contrast, this is proactive and more consistent. The workflow is typically established based on regular data coming from instruments, with only minor modifications needed over time. This leads to a more fixed, standardized process.
+
 ---
 
 ### **Bioimaging Specialist's Response to Workflow Development**

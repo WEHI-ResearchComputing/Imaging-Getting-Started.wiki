@@ -6,14 +6,6 @@ As a research scientist, I am seeking a **custom, yet simple and highly specific
 2. **Challenges with Command Line Interface**: Using command line tools, particularly on the Milton platform, is proving difficult and challenging for me.
 3. **Dependency on Bioimaging Specialists**: In the absence of a bioimaging specialist, I struggle with technical issues, making it hard for me to work independently.
 
-### Short-Term and Long-Term Workflow
-The nature of the accessble workflow should be determined by the specific needs of the researchers. Workflow can be categorised into short-term and long-term.
-#### Short-Term Workflow
-This is characterised by its reactive nature. Here, the workflow is tailored to specific, immediate research needs, often requiring customisation and quick adaptations. The workflow is driven by the unique requirements of each research project, leading to varied and often non-repetitive tasks.
-
-#### Long-Term Workflow
-In contrast, this is proactive and more consistent. The workflow is typically established based on regular data coming from instruments, with only minor modifications needed over time. This leads to a more fixed, standardized process.
-
 ---
 
 ### **Bioimaging Specialist's Response to Workflow Development**
@@ -23,6 +15,33 @@ As a bioimaging specialist frequently encountering such requests, I aim to devel
 - **Customizable Scripts**: The interface allows for the integration of custom scripts. These can be tailored to work efficiently with ambiguous data.
 - **User-Friendly Interface**: Moving away from traditional command line interfaces, this web-based platform offers an intuitive and user-friendly environment.
 - **Adjustable Parameters**: Researchers can adjust various parameters themselves. This flexibility ensures that the workflow can be adapted to suit specific tasks and data types.
+
+---
+### **Workflow Design for Bioimaging: Balancing Flexibility and Consistency**
+
+As a bioimaging specialist, addressing the diverse needs of researchers often involves creating two distinct types of workflows: short-term and long-term. Understanding the unique demands of each is crucial to developing accessible and efficient processes.
+
+#### **Short-Term Workflow: Adaptable and Customizable**
+
+Short-term workflows are defined by their need for rapid response and adaptability:
+
+- **Tailored Solutions**: Each workflow is customized to meet the immediate, specific demands of a research project.
+- **Quick Adaptation**: The nature of short-term workflows requires the ability to make fast adjustments in response to changing research needs.
+- **Non-repetitive Tasks**: Due to the unique requirements of each project, tasks vary widely and are often one-off in nature.
+
+The goal for short-term workflows is to design them with **parametrization** in mind, allowing for easy adjustments. They should be **modular**, facilitating reuse and adaptation for future tasks. The emphasis is on creating a workflow that's both **flexible** and **sustainable**.
+
+#### **Long-Term Workflow: Stable and Standardized**
+
+Long-term workflows, in contrast, are designed for consistency:
+
+- **Proactive Planning**: These workflows are developed in anticipation of regular, ongoing research needs.
+- **Minimal Adjustments**: Established from routine data, they require infrequent changes, promoting a standardized approach.
+- **Consistency and Maintenance**: The process is more fixed, with an emphasis on stability and low maintenance.
+
+For long-term workflows, the aim is to establish a solution that, while **fixed** in nature, still offers an **easy-to-use interface**. This interface should allow researchers to adjust parameters without hassle, ensuring the system remains user-friendly and accessible without sacrificing the workflow's integrity and reliability.
+
+In designing both workflow types, the key is to strike a balance between the flexibility required for short-term projects and the stability crucial for long-term processes, ensuring that researchers can focus on their science rather than the intricacies of the workflow itself.
 
 ___
 ### **The Ideal Solution: User-Centric Workflow Interface**

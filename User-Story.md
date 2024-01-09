@@ -6,6 +6,13 @@ As a research scientist, I am seeking a **custom, yet simple and highly specific
 2. **Challenges with Command Line Interface**: Using command line tools, particularly on the Milton platform, is proving difficult and challenging for me.
 3. **Dependency on Bioimaging Specialists**: In the absence of a bioimaging specialist, I struggle with technical issues, making it hard for me to work independently.
 
+### Short-Term and Long-Term Workflow
+The nature of the accessble workflow should be determined by the specific needs of the researchers. Workflow can be categorised into short-term and long-term.
+#### Short-Term Workflow
+This is characterised by its reactive nature. Here, the workflow is tailored to specific, immediate research needs, often requiring customisation and quick adaptations. The workflow is driven by the unique requirements of each research project, leading to varied and often non-repetitive tasks.
+
+#### Long-Term Workflow
+In contrast, this is proactive and more consistent. The workflow is typically established based on regular data coming from instruments, with only minor modifications needed over time. This leads to a more fixed, standardized process.
 ---
 
 ### **Bioimaging Specialist's Response to Workflow Development**

@@ -20,7 +20,6 @@ For students in this project, follow these steps to get started:
 
 This project work with data produced by [3D Lightsheet Microscopy](https://www.youtube.com/watch?v=afIkWHx3duc). The [presentation of previous students](https://wehieduau.sharepoint.com/:v:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Image%20Introduction/Imaging%20-%20Dingcheng%20Lu,%20Cassiel%20Huo,%20Starry%20Liu-20230525_110436-Meeting%20Recording.mp4?csf=1&web=1&e=TTs5gC) can be accessed via Teams. The [Napri Lattice Plugin](https://github.com/BioimageAnalysisCoreWEHI/napari_lattice) can serve as an example. This is an example [workflow](https://github.com/BioimageAnalysisCoreWEHI/napari_lattice/wiki/5.1-Workflows-(Custom-workflow)) and [dataset1](https://zenodo.org/record/7117784), [dataset2](https://zenodo.org/record/3362976).
 
-Reactive (short-term) vs Proactive (long-term) workflows
 
 
 ## Milton HPC

@@ -5,6 +5,7 @@ This repo will contain introductory wiki for the [Imaging Project](https://wehi-
 Main Pages:
 1. [Onboarding Checklist for WEHI Students](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Onboarding-checklist-for-WEHI-Student-Interns)
 2. [Overview of Domain](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Overview-of-Domain)
-3. [Testing Framework](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Testing-Framework-and-Progress)
-4. [Custom Platform](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Custom-Platform)
+3. [User Story](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/User-Story)
+4. [Testing Framework](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Testing-Framework-and-Progress)
+5. [Custom Platform](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Custom-Platform)
 

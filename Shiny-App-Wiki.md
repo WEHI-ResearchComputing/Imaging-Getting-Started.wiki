@@ -2,3 +2,5 @@
 
 
 [Link](https://mastering-shiny.org/basic-app.html) to set up basic shiny program
+
+We have created a demo of the custom platform on Shiny via OnDemand, [here](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/doc.aspx?sourcedoc={488b868b-75aa-460e-aea8-ace0ef2cc5e2}&action=edit) is the technical notes for the app.

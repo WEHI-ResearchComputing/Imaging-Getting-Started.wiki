@@ -1,5 +1,3 @@
-# Archived items
-
 This section includes all the past items that were deemed legendary, but worth reading upon. It encompasses all the previous tech stack, attempts and other important documents to getting started.
 
 ***

@@ -3,8 +3,8 @@ The "Box of Archives" section on the WEHI-ResearchComputing's Imaging Getting St
 ***
 ## Custom Platform
 * This custom platform was built by the previous teams of interns, it is a platform with both python frontend and backend.
-* [Read the custom platform WIKI here](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Galaxy-Wiki-(Archive))
+* [Documentation of Custom Platform](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Custom-Platform)
 
 ## Galaxy WIKI
 * The custom platform submits jobs to Galaxy.
-* [About Galaxy](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/High%E2%80%90level-Architecture)
+* [About Galaxy](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Galaxy-Wiki-(Archive))

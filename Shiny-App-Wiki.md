@@ -1,5 +1,6 @@
-
-
+## Shiny App/RStudio
+___
+The Shiny App is a library provided by RStudio, it is a platform that allows a web interface to be launched and accessed by a local host. However, we will be focused on launching a Shiny App on `OnDemand`. In this case, we have 2 ways to launch the web interface: RStudio or the Shiny App itself. 
 
 [Link](https://mastering-shiny.org/basic-app.html) to set up basic shiny program
 

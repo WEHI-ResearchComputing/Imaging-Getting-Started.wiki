@@ -2,7 +2,7 @@ The "Box of Archives" section on the WEHI-ResearchComputing's Imaging Getting St
 
 ***
 ## Past Student's work
-* [High Level Architecture](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/High%E2%80%90level-Architecture)
+* [High Level Architecture](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/High%E2%80%90level-Architecture-(Archive))
 
 ## Custom Platform
 * This custom platform was built by the previous teams of interns, it is a platform with both python frontend and backend.

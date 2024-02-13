@@ -13,4 +13,4 @@ The "Box of Archives" section on the WEHI-ResearchComputing's Imaging Getting St
 * [About Galaxy](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/_Testing-Framework-and-Progress-(Archive))
 
 ## Miscellaneous
-* [Testing Framework & Progress](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Testing-Framework-and-Progress)
+* [Testing Framework & Progress](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/_Testing-Framework-and-Progress-(Archive))

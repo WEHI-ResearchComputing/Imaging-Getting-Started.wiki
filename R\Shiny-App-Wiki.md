@@ -8,3 +8,5 @@ We have created a demo of the custom platform on Shiny via OnDemand, [here](http
 
 The high level infrastructure:
 ![High level infrastructure for Shiny/R OnDemand](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/assets/106832655/11a7bfe1-5472-4597-9658-0cda4ac57274)
+
+Run the app here: https://github.com/tinaashen/shiny-custom/tree/main

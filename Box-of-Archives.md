@@ -14,3 +14,4 @@ The "Box of Archives" section on the WEHI-ResearchComputing's Imaging Getting St
 
 ## Miscellaneous
 * [Testing Framework & Progress](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/_Testing-Framework-and-Progress-(Archive))
+* [Napari Lattice](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/_Napari-Lattice-Wiki)

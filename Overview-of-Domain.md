@@ -69,7 +69,8 @@ Feel free to update and this wiki as you find other useful resources.
 
 ---
 ## Archives
-This encapsulates the previous students work. As the latest batch of intern, we have collectively agreed that we have made progress and decided to move forward with the tech stack we employ.
+This encapsulates the previous students work. The BioImaging team has focused on three options, Jupyter Notebook, Python Flask and Nextflow Tower. These are the previous technologies touched on by previous interns.
+
 ---
 ## [Galaxy](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Galaxy-Wiki)
 Galaxy is an open-source, web-based platform that provides a user-friendly environment for performing data analysis, particularly in the fields of bioinformatics and computational biology. It was developed to make complex computational tools and workflows more accessible to researchers who may not have extensive programming experience.

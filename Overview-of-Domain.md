@@ -1,13 +1,3 @@
-## Table of Contents
-- Introduction
-- Galaxy
-- Napari Lattice
-- Nextflow
-- Nextflow Tower
-- Napari Lattice
-- Other tools
----
-
 ## Introduction
 The core of the project is to make the HPC democratisable for [Imaging](https://imaging.wehi.edu.au/) researchers at WEHI. The project aims to propose a user friendly and easily accessible workflow for analysing 3D Lightsheet Image data using Milton HPC. The Bioimaging Team has attempted to run their scripts on Jupyter Notebook, Nextflow Tower and Python Flask - we have been looking at R/Shiny as Python Flask is preferred but cannot run in Milton. 
 

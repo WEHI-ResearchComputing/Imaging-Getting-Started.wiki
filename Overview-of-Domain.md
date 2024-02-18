@@ -13,6 +13,7 @@ The core of the project is to make the HPC democratisable for [Imaging](https://
 
 ### Short-Term and Long-Term Workflow
 The nature of the accessble workflow should be determined by the specific needs of the researchers. Workflow can be categorised into short-term and long-term.
+
 #### Short-Term Workflow
 This is characterised by its reactive nature. Here, the workflow is tailored to specific, immediate research needs, often requiring customisation and quick adaptations. The workflow is driven by the unique requirements of each research project, leading to varied and often non-repetitive tasks.
 
@@ -35,7 +36,7 @@ Key features of Nextflow include:
 - Containerization Support: Nextflow integrates with container technologies like Docker and Singularity, enabling users to encapsulate software dependencies and ensure consistency across different execution environments.
 - Community and Collaboration: Nextflow has a growing community of users and contributors who share their workflows and collaborate on the improvement of the platform. This collaborative aspect fosters knowledge exchange and supports the reuse of existing workflows.
 
-### Geting Started With Nextflow
+### Getting Started With Nextflow
 Follow the [installation](https://www.nextflow.io/docs/latest/getstarted.html#installation) to install Nextflow. Here is an [example pipeline](https://www.nextflow.io/example1.html). Refer to the [documentation](https://www.nextflow.io/docs/latest/index.html) as you need.
 
 Pros:

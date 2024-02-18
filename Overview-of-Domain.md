@@ -5,7 +5,7 @@ The core of the project is to make the HPC democratisable for [Imaging](https://
 The nature of the accessble workflow should be determined by the specific needs of the researchers. Workflow can be categorised into short-term and long-term.
 
 #### Short-Term Workflow
-This is characterised by its reactive nature. Here, the workflow is tailored to specific, immediate research needs, often requiring customisation and quick adaptations. The workflow is driven by the unique requirements of each research project, leading to varied and often non-repetitive tasks.
+This is characterised by its reactive nature. Here, the workflow is tailored to specific, immediate research needs, often requiring customisation and quick adaptations. The workflow is driven by the unique requirements of each research project, leading to varied and often non-repetitive tasks. See [Research Scientist's Request for Custom Workflow](User-Story#research-scientists-request-for-custom-workflow)
 
 #### Long-Term Workflow
 In contrast, this is proactive and more consistent. The workflow is typically established based on regular data coming from instruments, with only minor modifications needed over time. This leads to a more fixed, standardized process.

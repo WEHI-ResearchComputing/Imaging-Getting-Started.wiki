@@ -7,5 +7,5 @@ Main Pages:
 2. [Overview of Domain](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Overview-of-Domain)
 3. [User Story](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/User-Story)
 4. [Testing Framework](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Testing-Framework-and-Progress)
-5. [Custom Platform](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Custom-Platform)
+5. [Custom Platform](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/R-Shiny-App-Wiki) running on R/Shiny
 

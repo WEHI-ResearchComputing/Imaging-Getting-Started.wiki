@@ -6,6 +6,5 @@ Main Pages:
 1. [Onboarding Checklist for WEHI Students](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Onboarding-checklist-for-WEHI-Student-Interns)
 2. [Overview of Domain](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Overview-of-Domain)
 3. [User Story](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/User-Story)
-4. [Testing Framework](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Testing-Framework-and-Progress)
 5. [Custom Platform](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/R-Shiny-App-Wiki) running on R/Shiny
-
+6. [Box of Archive]() containing work done by previous interns but no longer relevant to the project

@@ -10,3 +10,4 @@ The high level infrastructure:
 ![High level infrastructure for Shiny/R OnDemand](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/assets/106832655/11a7bfe1-5472-4597-9658-0cda4ac57274)
 
 Run the app here: https://github.com/tinaashen/shiny-custom/tree/main
+- Refer to [technical notes](https://wehieduau.sharepoint.com/:w:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Image%20Introduction/2023-2024%20Summer%20Technical%20Notes/Technical%20Notes%20Shiny.docx?d=w488b868b75aa460eaea8ace0ef2cc5e2&csf=1&web=1&e=FBHNic) for pictures.

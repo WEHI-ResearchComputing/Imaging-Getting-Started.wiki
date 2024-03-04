@@ -13,6 +13,9 @@ In contrast, this is proactive and more consistent. The workflow is typically es
 
 ## R/Shiny App
 ---
+The Shiny App is a library provided by RStudio, it is a platform that allows a web interface to be launched and accessed by a local host. However, we will be focused on launching a Shiny App on OnDemand. In this case, we have 2 ways to launch the web interface: RStudio or the Shiny App itself.
+
+[Check Out our Custom Platform here](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/R-Shiny-App-Wiki)
 
 ## Nextflow
 ---

@@ -6,7 +6,7 @@
 
 For students in this project, follow these steps to get started:
 
-1. Read and complete [Onboarding Document](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/High%E2%80%90level-Architecture) and [Overview of Domain](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Overview-of-Domain).
+1. Read and complete [Onboarding Document](https://figshare.com/articles/online_resource/RDM_0138_RCP_Student_Onboarding_Checklist/23280815) and [Overview of Domain](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Overview-of-Domain).
 2. Finish university mandatory modules for the internship placement
 3. Set up WEHI workday & finish mandatory modules and courses
 4. The [presentation of all previous students are in this folder](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Image%20Introduction/Final%20Presentations%20Imaging?csf=1&web=1&e=77fg7d) can be accessed via Teams/Sharepoint.

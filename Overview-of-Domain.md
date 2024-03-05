@@ -18,6 +18,7 @@ The Shiny App is a library provided by RStudio, it is a platform that allows a w
 [Check Out our Custom Platform here](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/R-Shiny-App-Wiki)
 
 ## Nextflow
+
 **Note**: The following sections of Nextflow and Nextflow Tower is no longer relevant for current and future intakes. However, please read to get a better understanding of the project
 ---
 Nextflow is an open-source workflow management system designed to facilitate the development, execution, and sharing of data-intensive and scalable scientific workflows. It allows researchers and data scientists to define complex computational pipelines as code, making it easy to automate and reproduce their data analysis tasks across various computing environments.

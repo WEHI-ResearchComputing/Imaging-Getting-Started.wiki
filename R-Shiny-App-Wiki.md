@@ -4,6 +4,12 @@ The Shiny App is a library provided by RStudio, it is a platform that allows a w
 
 [Link](https://mastering-shiny.org/basic-app.html) to set up basic shiny program
 
+### 2024 Semester 1 implementation:
+
+- [Here](https://github.com/JadenLing/Scikit-Coins) is the implementation
+
+### For the Summer Intake 2023-2024 implementation:
+
 We have created a demo of the custom platform on Shiny via OnDemand, 
 
 - Run the app here: https://github.com/tinaashen/shiny-custom/tree/main
@@ -34,4 +40,3 @@ The architecture allows a user without deep knowledge of HPC systems to perform 
 The high level infrastructure:
 
 ![High level infrastructure for Shiny/R OnDemand](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/assets/106832655/11a7bfe1-5472-4597-9658-0cda4ac57274)
-

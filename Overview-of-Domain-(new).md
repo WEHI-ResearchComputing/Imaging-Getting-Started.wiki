@@ -6,6 +6,10 @@ Imaging researchers have various workflows for different projects. A workflow ty
 
 To read more about the requests from the Imaging researchers, click [here](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/User-Story#research-scientists-request-for-custom-workflow)
 
+## App Interface
+
+The interface that researchers will access must be simply an easy-to-use. The interface ideally should have a dropdown menu that allows the researchers to select which workflow they want to use. After the researcher clicks on a workflow, the interface changes dynamically based on the requirements of the workflow. Some workflows require input for the parameters, others do not. However, most workflows will require an input directory for the unprocessed image and an output directory for the processed image/data.
+
 ## R/Shiny App
 The Shiny App is a library provided by RStudio, it is a platform that allows a web interface to be launched and accessed by a local host. However, we will be focused on launching a Shiny App on OnDemand. In this case, we have 2 ways to launch the web interface: RStudio or the Shiny App itself. For the final implementation, the app should be available on the Shiny App for researchers to access instead of RStudio to reduce complexities.
 

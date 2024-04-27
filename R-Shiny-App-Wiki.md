@@ -6,13 +6,11 @@ The Shiny App is a library provided by RStudio. It is a platform that allows a w
 
 ### 2024 Semester 1 implementation:
 
-- [Here](https://github.com/JadenLing/Scikit-Coins) is the implementation
+- [Here](https://github.com/JadenLing/Scikit-Coins) is the implementation. It is still a demo version, additional features still need to be added, primarily the customisable parameters that differ from workflow to workflow.
 
 - [here](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/doc.aspx?sourcedoc={488b868b-75aa-460e-aea8-ace0ef2cc5e2}&action=edit) is the technical notes for the app.
 
 ### For the Summer Intake 2023-2024 implementation:
-
-We have created a demo of the custom platform on Shiny via OnDemand, 
 
 - Run the app here: https://github.com/tinaashen/shiny-custom/tree/main
 

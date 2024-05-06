@@ -10,7 +10,7 @@ The primary motivation behind this project is to make the HPC democratisable for
 To achieve this goal, the Bioimaging Team has attempted to run their scripts on Jupyter Notebook, [Nextflow Tower](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Nextflow-Tower---(Sequra)-Wiki) and Python Flask. The Python Flask app is most preferable since it serves as the middle ground between Jupyter Notebook (user-friendly) and Nextflow Tower (customisable workflows at a central location). However, the Python Flask app cannot be run on Milton due to resource exhaustion. Hence, we are looking at an R/Shiny app to serve as an easy to use interface while also keeping it highly customisable.
 
 ## Main Pages:
-1. [Onboarding Checklist for WEHI Students](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Onboarding-Checklist-(new))
+1. [Onboarding Checklist for WEHI Students](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Onboarding-Checklist-(new)) to follow progress of Semester 1 2024 interns
 2. [Overview of Domain](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Overview-of-Domain-(new))
 3. [User Story](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/User-Story)
 5. [Custom Platform](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/R-Shiny-App-Wiki) running on R/Shiny on Open OnDemand as per 2024 Semester 1

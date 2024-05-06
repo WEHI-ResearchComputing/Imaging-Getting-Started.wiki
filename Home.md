@@ -13,7 +13,7 @@ To achieve this goal, the Bioimaging Team has attempted to run their scripts on 
 1. [Onboarding Checklist for WEHI Students](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Onboarding-Checklist-(new)) to follow progress of Semester 1 2024 interns
 2. [Overview of Domain](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Overview-of-Domain-(new))
 3. [User Story](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/User-Story)
-5. [Custom Platform](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/R-Shiny-App-Wiki) running on R/Shiny on Open OnDemand as per 2024 Semester 1
+5. [Custom Platform](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/R-Shiny-App-Wiki) running on R/Shiny on Open OnDemand as per 2024 Semester 1 (move to onboarding checklist and then remove later)
 6. [Box of Archive](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Box-of-Archives) containing work done by previous interns but no longer relevant to the project
 
 ## Notes:

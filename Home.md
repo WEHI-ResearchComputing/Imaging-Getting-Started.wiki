@@ -7,6 +7,7 @@ This repo will contain introductory wiki for the [Imaging Project](https://wehi-
 
 The primary motivation behind this project is to make the HPC democratisable for [Imaging](https://imaging.wehi.edu.au/) researchers at WEHI. We can distinguish between two types of users: technical users who are adept in Python and UNIX, and non-technical users who are less familiar with coding. Technical users can directly engage with Milton HPC (The high performance computing system at WEHI), however, non-technical users face challenges in utilising these resources efficiently due to their lack of coding expertise. Therefore, the project seeks to bridge this gap by providing a user-friendly interface, facilitating job submission and workflow management, thus empowering non-technical users to leverage HPC capabilities effectively.
 
+## 2024 Semester 1 Implementation
 To achieve this goal, the Bioimaging Team has attempted to run their scripts on Jupyter Notebook, [Nextflow Tower](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Nextflow-Tower---(Sequra)-Wiki) and Python Flask. The Python Flask app is most preferable since it serves as the middle ground between Jupyter Notebook (user-friendly) and Nextflow Tower (customisable workflows at a central location). However, the Python Flask app cannot be run on Milton due to resource exhaustion. Hence, we are looking at an R/Shiny app to serve as an easy to use interface while also keeping it highly customisable.
 
 ## Main Pages:

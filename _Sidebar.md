@@ -13,9 +13,11 @@ Note: The current code implementation could be found [here](https://github.com/W
 
 ***The following Sections are outdated but are here if you are curious what previous intakes did***
 
-## 2023-24 Summer Intake Implementation
+## Previous Intakes
+
+### 2023-24 Summer Intake
 1) [2023-24 Summer Intake Onboarding Checklist](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Onboarding-checklist-for-WEHI-Student-Interns)
 
 
-## 2023 Semester 2 Implementation
+### 2023 Semester 2 Implementation
 1) [Galaxy App Wiki](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Box-of-Archives)

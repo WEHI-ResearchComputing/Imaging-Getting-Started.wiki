@@ -10,6 +10,8 @@ The primary motivation behind this project is to make the HPC democratisable for
 ## 2024 Semester 1 Implementation
 To achieve this goal, the Bioimaging Team has attempted to run their scripts on Jupyter Notebook, [Nextflow Tower](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Nextflow-Tower---(Sequra)-Wiki) and Python Flask. The Python Flask app is most preferable since it serves as the middle ground between Jupyter Notebook (user-friendly) and Nextflow Tower (customisable workflows at a central location). However, the Python Flask app cannot be run on Milton due to resource exhaustion. Hence, we are looking at an R/Shiny app to serve as an easy to use interface while also keeping it highly customisable.
 
+Watch our Final Presentation [here](https://wehieduau.sharepoint.com/:v:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Image%20Introduction/Final%20Presentation%20-%20Imaging%20-%20Semester%201%202024.mp4?csf=1&web=1&e=sSUNdd&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&referrer=Outlook.Web&referrerScenario=email-linkwithembed)
+
 ## Main Pages:
 1. [Onboarding Checklist for WEHI Students](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Onboarding-Checklist-(new)) to follow progress of Semester 1 2024 interns
 2. [Overview of Domain](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Overview-of-Domain-(new))

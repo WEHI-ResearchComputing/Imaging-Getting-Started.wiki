@@ -6,8 +6,8 @@ For students in this project, follow these steps to get started:
 2. Finish university mandatory modules for the internship placement
 3. Set up WEHI workday & finish mandatory modules and courses
 4. Have a read of the [Overview of Domain](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Overview-of-Domain) to get a better understanding of the project information. This should prepare you for the whiteboard presentation with Rowland.
-- (add somewhere to watch our presentation: https://wehieduau.sharepoint.com/:p:/r/sites/StudentInternGroupatWEHI/_layouts/15/Doc.aspx?sourcedoc=%7BED2D3A4E-785E-4831-9C14-51E8514F2CCB%7D&file=Summer%202023-20241.pptx&action=edit&mobileredirect=true)
-5. Set up Milton HPC and ask for SLURM access from the WEHI support team
+5. Watch our [presentation](https://wehieduau.sharepoint.com/:p:/r/sites/StudentInternGroupatWEHI/_layouts/15/Doc.aspx?sourcedoc=%7BED2D3A4E-785E-4831-9C14-51E8514F2CCB%7D&file=Summer%202023-20241.pptx&action=edit&mobileredirect=true)) to get a better understanding of what we did for the project. 
+6. Set up Milton HPC and ask for SLURM access from the WEHI support team
 
     a. To get access, email the [WEHI support team](mailto:support@wehi.edu.au) (support@wehi.edu.au) requesting access to both Milton HPC and SLURM
 
@@ -17,6 +17,6 @@ For students in this project, follow these steps to get started:
 
     d.	*Note: there are also past videos on the Linux command line. Watch the videos if you have not used Linux before.
 
-6. Request for VAST Scratch Access [here](https://wehieduau.sharepoint.com/sites/rc2/SitePages/high-performance-storage.aspx#application-process-for-the-scratch-filesystem)
-7.	Run our [custom platform in Shiny App](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/R-Shiny-App-Wiki)
-8.	Try out the flask app that Lachlan Whitehead has created with the steps outlined [here](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/doc.aspx?sourcedoc={1adf747b-5e1e-4fbe-b529-4c1b6bb3ed51}&action=edit). This should give you an idea of the type of custom user interface the BioImaging team is looking for. If the link does not work, you can find this in the BioImaging Sharepoint folder under "2023-2024 Summer Technical Notes" with the name "Technical Notes HPC_PORTAL flask app"
+7. Request for VAST Scratch Access [here](https://wehieduau.sharepoint.com/sites/rc2/SitePages/high-performance-storage.aspx#application-process-for-the-scratch-filesystem)
+8.	Run our [custom platform in Shiny App](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/R-Shiny-App-Wiki)
+9.	Try out the flask app that Lachlan Whitehead has created with the steps outlined [here](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/doc.aspx?sourcedoc={1adf747b-5e1e-4fbe-b529-4c1b6bb3ed51}&action=edit). This should give you an idea of the type of custom user interface the BioImaging team is looking for. If the link does not work, you can find this in the BioImaging Sharepoint folder under "2023-2024 Summer Technical Notes" with the name "Technical Notes HPC_PORTAL flask app"

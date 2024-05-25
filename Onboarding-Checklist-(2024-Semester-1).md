@@ -6,7 +6,7 @@ For students in this project, follow these steps to get started:
 2. Finish university mandatory modules for the internship placement
 3. Set up WEHI workday & finish mandatory modules and courses
 4. Have a read of the [Overview of Domain](https://github.com/WEHI-ResearchComputing/Imaging-Getting-Started/wiki/Overview-of-Domain) to get a better understanding of the project information. This should prepare you for the whiteboard presentation with Rowland.
-5. Watch our [presentation](https://wehieduau.sharepoint.com/:p:/r/sites/StudentInternGroupatWEHI/_layouts/15/Doc.aspx?sourcedoc=%7BED2D3A4E-785E-4831-9C14-51E8514F2CCB%7D&file=Summer%202023-20241.pptx&action=edit&mobileredirect=true)) to get a better understanding of what we did for the project. 
+5. Watch our [presentation](https://wehieduau.sharepoint.com/:p:/r/sites/StudentInternGroupatWEHI/_layouts/15/Doc.aspx?sourcedoc=%7BED2D3A4E-785E-4831-9C14-51E8514F2CCB%7D&file=Summer%202023-20241.pptx&action=edit&mobileredirect=true) to get a better understanding of what we did for the project. 
 6. Set up Milton HPC and ask for SLURM access from the WEHI support team
 
     a. To get access, email the [WEHI support team](mailto:support@wehi.edu.au) (support@wehi.edu.au) requesting access to both Milton HPC and SLURM
